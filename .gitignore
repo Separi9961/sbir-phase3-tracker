@@ -1,0 +1,19 @@
+# Raw & intermediate datasets (large / reproducible from scripts)
+/data/raw/
+/data/processed/
+
+# Web dependencies & build output
+web/node_modules/
+web/dist/
+web/.vite/
+
+# Python artifacts & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local environment & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db

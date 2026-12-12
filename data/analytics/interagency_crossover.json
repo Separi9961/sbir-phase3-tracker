@@ -1,0 +1,505 @@
+{
+  "dod_vs_interagency_summary": [
+    {
+      "segment": "DoD / DoW",
+      "contract_count": 4465,
+      "share_of_contracts_pct": 77.0,
+      "unique_firms": 905,
+      "net_federal_obligations": 14676514384.46,
+      "share_of_obligations_pct": 67.69
+    },
+    {
+      "segment": "Interagency (Civilian)",
+      "contract_count": 1334,
+      "share_of_contracts_pct": 23.0,
+      "unique_firms": 378,
+      "net_federal_obligations": 7004142103.69,
+      "share_of_obligations_pct": 32.31
+    }
+  ],
+  "all_canonical_agencies": [
+    {
+      "canonical_agency": "Department of Defense (DoD/DoW)",
+      "is_dod": true,
+      "contract_count": 4465,
+      "unique_firms": 905,
+      "net_federal_obligations": 14676514384.46
+    },
+    {
+      "canonical_agency": "National Aeronautics and Space Administration (NASA)",
+      "is_dod": false,
+      "contract_count": 619,
+      "unique_firms": 205,
+      "net_federal_obligations": 664877154.35
+    },
+    {
+      "canonical_agency": "General Services Administration (GSA)",
+      "is_dod": false,
+      "contract_count": 448,
+      "unique_firms": 86,
+      "net_federal_obligations": 4799821399.06
+    },
+    {
+      "canonical_agency": "Department of Homeland Security (DHS)",
+      "is_dod": false,
+      "contract_count": 155,
+      "unique_firms": 56,
+      "net_federal_obligations": 1275940020.36
+    },
+    {
+      "canonical_agency": "Department of Commerce",
+      "is_dod": false,
+      "contract_count": 25,
+      "unique_firms": 19,
+      "net_federal_obligations": 25282443.98
+    },
+    {
+      "canonical_agency": "Department of the Interior",
+      "is_dod": false,
+      "contract_count": 19,
+      "unique_firms": 15,
+      "net_federal_obligations": 17261374.29
+    },
+    {
+      "canonical_agency": "National Archives and Records Administration (NARA)",
+      "is_dod": false,
+      "contract_count": 13,
+      "unique_firms": 1,
+      "net_federal_obligations": 21438808.57
+    },
+    {
+      "canonical_agency": "Department of Veterans Affairs",
+      "is_dod": false,
+      "contract_count": 10,
+      "unique_firms": 7,
+      "net_federal_obligations": 72964549.89
+    },
+    {
+      "canonical_agency": "Department of Transportation",
+      "is_dod": false,
+      "contract_count": 8,
+      "unique_firms": 6,
+      "net_federal_obligations": 2680766.13
+    },
+    {
+      "canonical_agency": "Department of the Treasury",
+      "is_dod": false,
+      "contract_count": 8,
+      "unique_firms": 6,
+      "net_federal_obligations": 38352252.93
+    },
+    {
+      "canonical_agency": "Department of Energy",
+      "is_dod": false,
+      "contract_count": 7,
+      "unique_firms": 7,
+      "net_federal_obligations": 7571791.03
+    },
+    {
+      "canonical_agency": "Department of Health and Human Services",
+      "is_dod": false,
+      "contract_count": 5,
+      "unique_firms": 3,
+      "net_federal_obligations": 14860969.86
+    },
+    {
+      "canonical_agency": "Department of Agriculture",
+      "is_dod": false,
+      "contract_count": 4,
+      "unique_firms": 3,
+      "net_federal_obligations": 21096499.66
+    },
+    {
+      "canonical_agency": "Department of Housing and Urban Development",
+      "is_dod": false,
+      "contract_count": 4,
+      "unique_firms": 1,
+      "net_federal_obligations": 1066500.0
+    },
+    {
+      "canonical_agency": "Department of Justice",
+      "is_dod": false,
+      "contract_count": 4,
+      "unique_firms": 4,
+      "net_federal_obligations": 12360431.87
+    },
+    {
+      "canonical_agency": "Department of Education",
+      "is_dod": false,
+      "contract_count": 2,
+      "unique_firms": 2,
+      "net_federal_obligations": 27077664.21
+    },
+    {
+      "canonical_agency": "Department of State",
+      "is_dod": false,
+      "contract_count": 1,
+      "unique_firms": 1,
+      "net_federal_obligations": 809925.0
+    },
+    {
+      "canonical_agency": "Small Business Administration",
+      "is_dod": false,
+      "contract_count": 1,
+      "unique_firms": 1,
+      "net_federal_obligations": 228865.75
+    },
+    {
+      "canonical_agency": "Social Security Administration",
+      "is_dod": false,
+      "contract_count": 1,
+      "unique_firms": 1,
+      "net_federal_obligations": 450686.75
+    }
+  ],
+  "top10_civilian_agencies": [
+    "National Aeronautics and Space Administration (NASA)",
+    "General Services Administration (GSA)",
+    "Department of Homeland Security (DHS)",
+    "Department of Commerce",
+    "Department of the Interior",
+    "National Archives and Records Administration (NARA)",
+    "Department of Veterans Affairs",
+    "Department of Transportation",
+    "Department of the Treasury",
+    "Department of Energy"
+  ],
+  "branch_to_civilian_matrix": [
+    {
+      "originating_dod_branch": "Air Force",
+      "receiving_agency": "General Services Administration (GSA)",
+      "contract_count": 320,
+      "unique_firms": 61,
+      "net_federal_obligations": 4031326492.17
+    },
+    {
+      "originating_dod_branch": "Air Force",
+      "receiving_agency": "National Aeronautics and Space Administration (NASA)",
+      "contract_count": 301,
+      "unique_firms": 96,
+      "net_federal_obligations": 466632328.66
+    },
+    {
+      "originating_dod_branch": "Navy",
+      "receiving_agency": "National Aeronautics and Space Administration (NASA)",
+      "contract_count": 152,
+      "unique_firms": 46,
+      "net_federal_obligations": 120035506.24
+    },
+    {
+      "originating_dod_branch": "Air Force",
+      "receiving_agency": "Department of Homeland Security (DHS)",
+      "contract_count": 129,
+      "unique_firms": 37,
+      "net_federal_obligations": 1193658427.58
+    },
+    {
+      "originating_dod_branch": "Defense Advanced Research Projects Agency",
+      "receiving_agency": "General Services Administration (GSA)",
+      "contract_count": 67,
+      "unique_firms": 4,
+      "net_federal_obligations": 311327231.49
+    },
+    {
+      "originating_dod_branch": "Army",
+      "receiving_agency": "National Aeronautics and Space Administration (NASA)",
+      "contract_count": 52,
+      "unique_firms": 28,
+      "net_federal_obligations": 29134428.23
+    },
+    {
+      "originating_dod_branch": "Defense Advanced Research Projects Agency",
+      "receiving_agency": "National Aeronautics and Space Administration (NASA)",
+      "contract_count": 49,
+      "unique_firms": 9,
+      "net_federal_obligations": 30353247.64
+    },
+    {
+      "originating_dod_branch": "Navy",
+      "receiving_agency": "General Services Administration (GSA)",
+      "contract_count": 40,
+      "unique_firms": 12,
+      "net_federal_obligations": 344474574.56
+    },
+    {
+      "originating_dod_branch": "Missile Defense Agency",
+      "receiving_agency": "National Aeronautics and Space Administration (NASA)",
+      "contract_count": 28,
+      "unique_firms": 11,
+      "net_federal_obligations": 9969518.95
+    },
+    {
+      "originating_dod_branch": "Air Force",
+      "receiving_agency": "All Other Civilian Agencies",
+      "contract_count": 21,
+      "unique_firms": 11,
+      "net_federal_obligations": 77977356.68
+    },
+    {
+      "originating_dod_branch": "Air Force",
+      "receiving_agency": "Department of Commerce",
+      "contract_count": 13,
+      "unique_firms": 10,
+      "net_federal_obligations": 22345759.2
+    },
+    {
+      "originating_dod_branch": "Air Force",
+      "receiving_agency": "National Archives and Records Administration (NARA)",
+      "contract_count": 13,
+      "unique_firms": 1,
+      "net_federal_obligations": 21438808.57
+    },
+    {
+      "originating_dod_branch": "Defense Health Agency",
+      "receiving_agency": "National Aeronautics and Space Administration (NASA)",
+      "contract_count": 11,
+      "unique_firms": 3,
+      "net_federal_obligations": 4664411.0
+    },
+    {
+      "originating_dod_branch": "Defense Logistics Agency",
+      "receiving_agency": "National Aeronautics and Space Administration (NASA)",
+      "contract_count": 9,
+      "unique_firms": 2,
+      "net_federal_obligations": 449464.63
+    },
+    {
+      "originating_dod_branch": "Air Force",
+      "receiving_agency": "Department of the Interior",
+      "contract_count": 8,
+      "unique_firms": 6,
+      "net_federal_obligations": 15907447.82
+    },
+    {
+      "originating_dod_branch": "Air Force",
+      "receiving_agency": "Department of the Treasury",
+      "contract_count": 8,
+      "unique_firms": 6,
+      "net_federal_obligations": 38352252.93
+    },
+    {
+      "originating_dod_branch": "Navy",
+      "receiving_agency": "Department of Homeland Security (DHS)",
+      "contract_count": 8,
+      "unique_firms": 5,
+      "net_federal_obligations": 31481012.5
+    },
+    {
+      "originating_dod_branch": "Air Force",
+      "receiving_agency": "Department of Veterans Affairs",
+      "contract_count": 7,
+      "unique_firms": 5,
+      "net_federal_obligations": 25946662.58
+    },
+    {
+      "originating_dod_branch": "Army",
+      "receiving_agency": "Department of Homeland Security (DHS)",
+      "contract_count": 7,
+      "unique_firms": 6,
+      "net_federal_obligations": 23787798.0
+    },
+    {
+      "originating_dod_branch": "Army",
+      "receiving_agency": "General Services Administration (GSA)",
+      "contract_count": 7,
+      "unique_firms": 3,
+      "net_federal_obligations": 38992739.84
+    },
+    {
+      "originating_dod_branch": "Defense Advanced Research Projects Agency",
+      "receiving_agency": "Department of Homeland Security (DHS)",
+      "contract_count": 7,
+      "unique_firms": 4,
+      "net_federal_obligations": 18467246.05
+    },
+    {
+      "originating_dod_branch": "Defense Logistics Agency",
+      "receiving_agency": "General Services Administration (GSA)",
+      "contract_count": 7,
+      "unique_firms": 1,
+      "net_federal_obligations": 5725720.11
+    },
+    {
+      "originating_dod_branch": "Office for Chemical and Biological Defense",
+      "receiving_agency": "National Aeronautics and Space Administration (NASA)",
+      "contract_count": 7,
+      "unique_firms": 4,
+      "net_federal_obligations": 2099389.0
+    },
+    {
+      "originating_dod_branch": "Navy",
+      "receiving_agency": "Department of Commerce",
+      "contract_count": 6,
+      "unique_firms": 5,
+      "net_federal_obligations": 2751327.36
+    },
+    {
+      "originating_dod_branch": "Space Development Agency",
+      "receiving_agency": "National Aeronautics and Space Administration (NASA)",
+      "contract_count": 5,
+      "unique_firms": 2,
+      "net_federal_obligations": 414836.0
+    },
+    {
+      "originating_dod_branch": "Air Force",
+      "receiving_agency": "Department of Transportation",
+      "contract_count": 4,
+      "unique_firms": 3,
+      "net_federal_obligations": 633082.47
+    },
+    {
+      "originating_dod_branch": "Defense Advanced Research Projects Agency",
+      "receiving_agency": "Department of the Interior",
+      "contract_count": 4,
+      "unique_firms": 3,
+      "net_federal_obligations": 1906282.96
+    },
+    {
+      "originating_dod_branch": "Special Operations Command",
+      "receiving_agency": "National Aeronautics and Space Administration (NASA)",
+      "contract_count": 4,
+      "unique_firms": 3,
+      "net_federal_obligations": 1064192.0
+    },
+    {
+      "originating_dod_branch": "Air Force",
+      "receiving_agency": "Department of Energy",
+      "contract_count": 3,
+      "unique_firms": 3,
+      "net_federal_obligations": 2896156.07
+    },
+    {
+      "originating_dod_branch": "Army",
+      "receiving_agency": "Department of the Interior",
+      "contract_count": 3,
+      "unique_firms": 3,
+      "net_federal_obligations": -537294.99
+    },
+    {
+      "originating_dod_branch": "Defense Advanced Research Projects Agency",
+      "receiving_agency": "Department of Commerce",
+      "contract_count": 3,
+      "unique_firms": 1,
+      "net_federal_obligations": 87007.42
+    },
+    {
+      "originating_dod_branch": "Defense Threat Reduction Agency",
+      "receiving_agency": "Department of Homeland Security (DHS)",
+      "contract_count": 3,
+      "unique_firms": 3,
+      "net_federal_obligations": 945587.23
+    },
+    {
+      "originating_dod_branch": "Missile Defense Agency",
+      "receiving_agency": "General Services Administration (GSA)",
+      "contract_count": 3,
+      "unique_firms": 2,
+      "net_federal_obligations": 40301564.96
+    },
+    {
+      "originating_dod_branch": "Navy",
+      "receiving_agency": "Department of Veterans Affairs",
+      "contract_count": 3,
+      "unique_firms": 2,
+      "net_federal_obligations": 47017887.31
+    },
+    {
+      "originating_dod_branch": "Navy",
+      "receiving_agency": "Department of the Interior",
+      "contract_count": 3,
+      "unique_firms": 2,
+      "net_federal_obligations": -12737.0
+    },
+    {
+      "originating_dod_branch": "Army",
+      "receiving_agency": "Department of Commerce",
+      "contract_count": 2,
+      "unique_firms": 2,
+      "net_federal_obligations": 40000.0
+    },
+    {
+      "originating_dod_branch": "Defense Health Agency",
+      "receiving_agency": "Department of Transportation",
+      "contract_count": 2,
+      "unique_firms": 1,
+      "net_federal_obligations": 879635.0
+    },
+    {
+      "originating_dod_branch": "Navy",
+      "receiving_agency": "Department of Energy",
+      "contract_count": 2,
+      "unique_firms": 2,
+      "net_federal_obligations": 1494911.96
+    },
+    {
+      "originating_dod_branch": "Navy",
+      "receiving_agency": "Department of Transportation",
+      "contract_count": 2,
+      "unique_firms": 2,
+      "net_federal_obligations": 1168048.66
+    },
+    {
+      "originating_dod_branch": "Office of the Secretary of Defense",
+      "receiving_agency": "General Services Administration (GSA)",
+      "contract_count": 2,
+      "unique_firms": 1,
+      "net_federal_obligations": 9445639.43
+    },
+    {
+      "originating_dod_branch": "Special Operations Command",
+      "receiving_agency": "General Services Administration (GSA)",
+      "contract_count": 2,
+      "unique_firms": 2,
+      "net_federal_obligations": 18227436.5
+    },
+    {
+      "originating_dod_branch": "Army",
+      "receiving_agency": "All Other Civilian Agencies",
+      "contract_count": 1,
+      "unique_firms": 1,
+      "net_federal_obligations": -25813.58
+    },
+    {
+      "originating_dod_branch": "Defense Advanced Research Projects Agency",
+      "receiving_agency": "Department of Energy",
+      "contract_count": 1,
+      "unique_firms": 1,
+      "net_federal_obligations": 1045449.0
+    },
+    {
+      "originating_dod_branch": "Defense Threat Reduction Agency",
+      "receiving_agency": "Department of Energy",
+      "contract_count": 1,
+      "unique_firms": 1,
+      "net_federal_obligations": 2135274.0
+    },
+    {
+      "originating_dod_branch": "Office of the Secretary of Defense",
+      "receiving_agency": "Department of Commerce",
+      "contract_count": 1,
+      "unique_firms": 1,
+      "net_federal_obligations": 58350.0
+    },
+    {
+      "originating_dod_branch": "Special Operations Command",
+      "receiving_agency": "Department of the Interior",
+      "contract_count": 1,
+      "unique_firms": 1,
+      "net_federal_obligations": -2324.5
+    },
+    {
+      "originating_dod_branch": "Strategic Capabilities Office",
+      "receiving_agency": "Department of Homeland Security (DHS)",
+      "contract_count": 1,
+      "unique_firms": 1,
+      "net_federal_obligations": 7599949.0
+    },
+    {
+      "originating_dod_branch": "Strategic Capabilities Office",
+      "receiving_agency": "National Aeronautics and Space Administration (NASA)",
+      "contract_count": 1,
+      "unique_firms": 1,
+      "net_federal_obligations": 59832.0
+    }
+  ]
+}

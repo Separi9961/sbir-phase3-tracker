@@ -1,0 +1,89 @@
+{
+  "by_pricing_family": [
+    {
+      "pricing_family": "Firm-Fixed-Price",
+      "contract_count": 3773,
+      "share_of_contracts_pct": 65.06,
+      "net_federal_obligations": 9633459656.36,
+      "share_of_obligations_pct": 44.43,
+      "detail_breakdown": {
+        "FIRM FIXED PRICE": 3733,
+        "FIXED PRICE LEVEL OF EFFORT": 35,
+        "FIXED PRICE AWARD FEE": 3,
+        "FIXED PRICE INCENTIVE": 2
+      }
+    },
+    {
+      "pricing_family": "Cost-Plus",
+      "contract_count": 1569,
+      "share_of_contracts_pct": 27.06,
+      "net_federal_obligations": 9044012501.19,
+      "share_of_obligations_pct": 41.71,
+      "detail_breakdown": {
+        "COST PLUS FIXED FEE": 1541,
+        "COST NO FEE": 17,
+        "COST PLUS INCENTIVE FEE": 8,
+        "COST SHARING": 3
+      }
+    },
+    {
+      "pricing_family": "Time & Materials / Labor Hour",
+      "contract_count": 119,
+      "share_of_contracts_pct": 2.05,
+      "net_federal_obligations": 1909610657.74,
+      "share_of_obligations_pct": 8.81,
+      "detail_breakdown": {
+        "TIME AND MATERIALS": 75,
+        "LABOR HOURS": 44
+      }
+    },
+    {
+      "pricing_family": "Other",
+      "contract_count": 0,
+      "share_of_contracts_pct": 0.0,
+      "net_federal_obligations": 0.0,
+      "share_of_obligations_pct": 0.0,
+      "detail_breakdown": {}
+    },
+    {
+      "pricing_family": "Unreported/Missing",
+      "contract_count": 338,
+      "share_of_contracts_pct": 5.83,
+      "net_federal_obligations": 1093573672.86,
+      "share_of_obligations_pct": 5.04,
+      "detail_breakdown": {
+        "Unreported/Missing": 338
+      }
+    }
+  ],
+  "coverage_by_track": [
+    {
+      "source_track": "Track A Only (USAspending)",
+      "total_contracts": 126,
+      "pricing_reported_count": 126,
+      "pricing_missing_count": 0,
+      "coverage_rate_pct": 100.0
+    },
+    {
+      "source_track": "Track B Only (FPDS ATOM)",
+      "total_contracts": 4333,
+      "pricing_reported_count": 3995,
+      "pricing_missing_count": 338,
+      "coverage_rate_pct": 92.2
+    },
+    {
+      "source_track": "Both Track A & Track B",
+      "total_contracts": 1340,
+      "pricing_reported_count": 1340,
+      "pricing_missing_count": 0,
+      "coverage_rate_pct": 100.0
+    },
+    {
+      "source_track": "All Matched Contracts/Orders",
+      "total_contracts": 5799,
+      "pricing_reported_count": 5461,
+      "pricing_missing_count": 338,
+      "coverage_rate_pct": 94.17
+    }
+  ]
+}

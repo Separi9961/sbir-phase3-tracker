@@ -1,0 +1,318 @@
+{
+  "sec4_proposal_cap_exposure": {
+    "definition": "Locked 2018-2026 DoD SBIR/STTR UEIs bucketed by peak single-year DoD Phase I + Direct-to-Phase-II award count (strictly aggregate).",
+    "total_cohort_firms": 5624,
+    "total_phase1_d2p2_awards": 17712,
+    "buckets": [
+      {
+        "peak_annual_phase1_d2p2_bucket": "1",
+        "firm_count": 3858,
+        "share_of_cohort_firms_pct": 68.6,
+        "firms_with_phase3_count": 512,
+        "total_phase1_d2p2_awards": 5416,
+        "share_of_phase1_d2p2_awards_pct": 30.58,
+        "phase3_contract_count": 1962,
+        "phase3_net_obligations": 6112394406.87,
+        "share_of_phase3_obligations_pct": 28.19
+      },
+      {
+        "peak_annual_phase1_d2p2_bucket": "2\u20133",
+        "firm_count": 1165,
+        "share_of_cohort_firms_pct": 20.71,
+        "firms_with_phase3_count": 359,
+        "total_phase1_d2p2_awards": 5457,
+        "share_of_phase1_d2p2_awards_pct": 30.81,
+        "phase3_contract_count": 1826,
+        "phase3_net_obligations": 8333578227.53,
+        "share_of_phase3_obligations_pct": 38.44
+      },
+      {
+        "peak_annual_phase1_d2p2_bucket": "4\u20135",
+        "firm_count": 195,
+        "share_of_cohort_firms_pct": 3.47,
+        "firms_with_phase3_count": 109,
+        "total_phase1_d2p2_awards": 2196,
+        "share_of_phase1_d2p2_awards_pct": 12.4,
+        "phase3_contract_count": 707,
+        "phase3_net_obligations": 2112362526.23,
+        "share_of_phase3_obligations_pct": 9.74
+      },
+      {
+        "peak_annual_phase1_d2p2_bucket": "6\u201310",
+        "firm_count": 71,
+        "share_of_cohort_firms_pct": 1.26,
+        "firms_with_phase3_count": 48,
+        "total_phase1_d2p2_awards": 1639,
+        "share_of_phase1_d2p2_awards_pct": 9.25,
+        "phase3_contract_count": 484,
+        "phase3_net_obligations": 2049567322.26,
+        "share_of_phase3_obligations_pct": 9.45
+      },
+      {
+        "peak_annual_phase1_d2p2_bucket": "11+",
+        "firm_count": 32,
+        "share_of_cohort_firms_pct": 0.57,
+        "firms_with_phase3_count": 32,
+        "total_phase1_d2p2_awards": 3004,
+        "share_of_phase1_d2p2_awards_pct": 16.96,
+        "phase3_contract_count": 552,
+        "phase3_net_obligations": 1391238777.5,
+        "share_of_phase3_obligations_pct": 6.42
+      },
+      {
+        "peak_annual_phase1_d2p2_bucket": "0 (Standard Phase II Only in 2018\u20132026)",
+        "firm_count": 303,
+        "share_of_cohort_firms_pct": 5.39,
+        "firms_with_phase3_count": 63,
+        "total_phase1_d2p2_awards": 0,
+        "share_of_phase1_d2p2_awards_pct": 0.0,
+        "phase3_contract_count": 268,
+        "phase3_net_obligations": 1681515227.76,
+        "share_of_phase3_obligations_pct": 7.76
+      }
+    ]
+  },
+  "sec3_strategic_breakthrough_pool": {
+    "definition": "Firms holding >= 2 DoD Phase II awards in 2021-2025 with $0 observed Phase III Net Federal Obligations (strictly aggregate; no named firms).",
+    "total_firms_ge2_p2_2021_2025": 1302,
+    "firms_with_zero_phase3_obligations": 770,
+    "firms_already_with_positive_phase3_obligations": 525,
+    "firms_with_net_negative_phase3_obligations": 7,
+    "by_primary_dod_branch": [
+      {
+        "primary_branch": "Air Force",
+        "firm_count": 434
+      },
+      {
+        "primary_branch": "Navy",
+        "firm_count": 108
+      },
+      {
+        "primary_branch": "Army",
+        "firm_count": 82
+      },
+      {
+        "primary_branch": "Defense Advanced Research Projects Agency",
+        "firm_count": 42
+      },
+      {
+        "primary_branch": "Defense Health Agency",
+        "firm_count": 30
+      },
+      {
+        "primary_branch": "Missile Defense Agency",
+        "firm_count": 26
+      },
+      {
+        "primary_branch": "Special Operations Command",
+        "firm_count": 14
+      },
+      {
+        "primary_branch": "Defense Logistics Agency",
+        "firm_count": 11
+      },
+      {
+        "primary_branch": "Office for Chemical and Biological Defense",
+        "firm_count": 6
+      },
+      {
+        "primary_branch": "Space Development Agency",
+        "firm_count": 6
+      },
+      {
+        "primary_branch": "National Geospatial-Intelligence Agency",
+        "firm_count": 4
+      },
+      {
+        "primary_branch": "Defense Threat Reduction Agency",
+        "firm_count": 3
+      },
+      {
+        "primary_branch": "Office of the Secretary of Defense",
+        "firm_count": 3
+      },
+      {
+        "primary_branch": "Strategic Capabilities Office",
+        "firm_count": 1
+      }
+    ],
+    "by_state": [
+      {
+        "state": "California",
+        "firm_count": 164
+      },
+      {
+        "state": "Virginia",
+        "firm_count": 66
+      },
+      {
+        "state": "Texas",
+        "firm_count": 55
+      },
+      {
+        "state": "Florida",
+        "firm_count": 40
+      },
+      {
+        "state": "Ohio",
+        "firm_count": 38
+      },
+      {
+        "state": "New York",
+        "firm_count": 38
+      },
+      {
+        "state": "Massachusetts",
+        "firm_count": 37
+      },
+      {
+        "state": "Colorado",
+        "firm_count": 36
+      },
+      {
+        "state": "Maryland",
+        "firm_count": 26
+      },
+      {
+        "state": "Pennsylvania",
+        "firm_count": 21
+      },
+      {
+        "state": "North Carolina",
+        "firm_count": 20
+      },
+      {
+        "state": "Illinois",
+        "firm_count": 18
+      },
+      {
+        "state": "Arizona",
+        "firm_count": 17
+      },
+      {
+        "state": "Alabama",
+        "firm_count": 16
+      },
+      {
+        "state": "New Jersey",
+        "firm_count": 15
+      },
+      {
+        "state": "Georgia",
+        "firm_count": 14
+      },
+      {
+        "state": "Washington",
+        "firm_count": 14
+      },
+      {
+        "state": "Michigan",
+        "firm_count": 13
+      },
+      {
+        "state": "Connecticut",
+        "firm_count": 10
+      },
+      {
+        "state": "District of Columbia",
+        "firm_count": 10
+      },
+      {
+        "state": "Tennessee",
+        "firm_count": 10
+      },
+      {
+        "state": "Indiana",
+        "firm_count": 8
+      },
+      {
+        "state": "Oregon",
+        "firm_count": 7
+      },
+      {
+        "state": "Utah",
+        "firm_count": 7
+      },
+      {
+        "state": "New Mexico",
+        "firm_count": 7
+      },
+      {
+        "state": "Wisconsin",
+        "firm_count": 6
+      },
+      {
+        "state": "Minnesota",
+        "firm_count": 5
+      },
+      {
+        "state": "New Hampshire",
+        "firm_count": 5
+      },
+      {
+        "state": "Missouri",
+        "firm_count": 5
+      },
+      {
+        "state": "Rhode Island",
+        "firm_count": 4
+      },
+      {
+        "state": "Arkansas",
+        "firm_count": 4
+      },
+      {
+        "state": "Kansas",
+        "firm_count": 4
+      },
+      {
+        "state": "Wyoming",
+        "firm_count": 4
+      },
+      {
+        "state": "Montana",
+        "firm_count": 3
+      },
+      {
+        "state": "Oklahoma",
+        "firm_count": 3
+      },
+      {
+        "state": "South Carolina",
+        "firm_count": 3
+      },
+      {
+        "state": "Hawaii",
+        "firm_count": 3
+      },
+      {
+        "state": "Kentucky",
+        "firm_count": 2
+      },
+      {
+        "state": "Nebraska",
+        "firm_count": 2
+      },
+      {
+        "state": "Vermont",
+        "firm_count": 2
+      },
+      {
+        "state": "Idaho",
+        "firm_count": 2
+      },
+      {
+        "state": "Nevada",
+        "firm_count": 2
+      },
+      {
+        "state": "Delaware",
+        "firm_count": 2
+      },
+      {
+        "state": "Maine",
+        "firm_count": 2
+      }
+    ]
+  }
+}

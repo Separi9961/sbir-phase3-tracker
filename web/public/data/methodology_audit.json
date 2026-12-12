@@ -1,0 +1,166 @@
+{
+  "kpis": {
+    "sbir_cohort_awards_2018_2026": 26203,
+    "sbir_cohort_unique_ueis": 5624,
+    "sbir_phase2_firms": 3559,
+    "sbir_phase1_only_firms": 2065,
+    "phase2_firms_converted_to_phase3_contracts": 976,
+    "phase2_firm_conversion_rate_pct": 27.42,
+    "phase2_converted_net_obligations": 20423522717.17,
+    "phase1_only_firms_with_phase3_contracts": 147,
+    "firms_with_idv_only": 13,
+    "full_matched_cohort_firms": 1123,
+    "matched_phase3_contracts_orders": 5799,
+    "matched_phase3_idvs_separated": 521,
+    "net_federal_obligations_contracts_orders": 21680656488.15,
+    "net_federal_obligations_idvs_separated": 66426752.23,
+    "median_clean_lag_months": 23.7
+  },
+  "pipeline_funnel": [
+    {
+      "stage": "SBIR.gov Raw Bulk CSV (All Agencies, 1983\u20132026)",
+      "count": 219784,
+      "note": "Immutable raw source"
+    },
+    {
+      "stage": "DoD/DoW SBIR & STTR Awards (2018\u20132026)",
+      "count": 26203,
+      "note": "7 UEI-unresolved DUNS-only rows retained (0 dropped)"
+    },
+    {
+      "stage": "Locked DoD Cohort Unique UEIs (2018\u20132026)",
+      "count": 5624,
+      "note": "3,559 Phase II + 2,065 Phase I-only firms"
+    },
+    {
+      "stage": "Track A: USAspending Raw Download (All Agencies)",
+      "count": 2790,
+      "note": "50 prior-phase FPs + 661 weak-desc excluded; 2,079 retained"
+    },
+    {
+      "stage": "Track B: FPDS ST3 Transactions (All Agencies)",
+      "count": 3922,
+      "note": "393 pages, 0 unknown record kinds"
+    },
+    {
+      "stage": "Track B: FPDS SR3 Transactions (5,624 Cohort UEIs)",
+      "count": 26357,
+      "note": "141 OR-batches (36,030+ national SR3 universe)"
+    },
+    {
+      "stage": "Unified Deduplicated Phase III Pool (Track A \u222a Track B)",
+      "count": 7094,
+      "note": "6,557 Track B awards + 537 Track A-only"
+    },
+    {
+      "stage": "Primary Matched Phase III Records (Cohort UEIs)",
+      "count": 6320,
+      "note": "5,799 contracts/orders + 521 IDVs; 0 silently dropped"
+    }
+  ],
+  "pre2018_carryover_audit": {
+    "matched_phase2_firms_with_pre2018_dod_p2": 455,
+    "matched_phase1_only_firms_with_pre2018_dod_p2": 40,
+    "all_3559_phase2_firms_with_pre2018_dod_p2": 997,
+    "all_2065_phase1_only_firms_with_pre2018_dod_p2": 194,
+    "lag_summary": {
+      "matched_phase2_firms_total": 976,
+      "pre2018_p2_carryover_firms": 455,
+      "p3_signed_before_earliest_2018_p2": 280,
+      "p3_eff_before_earliest_2018_p2": 320,
+      "valid_pair_count_p3_ge_p2_signed": 696,
+      "clean_no_carryover_valid_count": 438,
+      "excluded_from_clean_lag_count": 538,
+      "median_earliest_p2_to_p3_months_all_valid": 21.2,
+      "median_recent_prior_p2_to_p3_months_all_valid": 10.5,
+      "median_earliest_p2_to_p3_months_clean_no_carryover": 23.7,
+      "median_recent_prior_p2_to_p3_months_clean_no_carryover": 12.4,
+      "p25_earliest_clean_mo": 11.9,
+      "p75_earliest_clean_mo": 39.9
+    }
+  },
+  "negative_obligations_audit": {
+    "total_contracts": 5799,
+    "net_positive_count": 5366,
+    "net_positive_obligations": 21693907707.71,
+    "net_zero_count": 290,
+    "net_negative_count": 143,
+    "net_negative_obligations": -13251219.56,
+    "net_federal_obligations_total": 21680656488.15,
+    "neg_earliest_fpds_signed_pre2018": 0,
+    "neg_in_track_a_count": 30,
+    "neg_usa_base_date_pre2018": 29,
+    "neg_all_fpds_tx_negative_closeouts": 87,
+    "total_negative_mod_transactions": 1544,
+    "contracts_with_any_negative_mod": 1098
+  },
+  "confidence_tiers": [
+    {
+      "confidence_tier": "both",
+      "all_matched_records_incl_idvs": 1413,
+      "share_of_all_matched_pct": 22.36,
+      "contracts_orders_only": 1258,
+      "share_of_contracts_pct": 21.69,
+      "net_federal_obligations": 4507999134.07,
+      "ambiguous_multi_phase_desc_count": 75
+    },
+    {
+      "confidence_tier": "FPDS-coded",
+      "all_matched_records_incl_idvs": 4766,
+      "share_of_all_matched_pct": 75.41,
+      "contracts_orders_only": 4431,
+      "share_of_contracts_pct": 76.41,
+      "net_federal_obligations": 16868298505.94,
+      "ambiguous_multi_phase_desc_count": 0
+    },
+    {
+      "confidence_tier": "description-matched",
+      "all_matched_records_incl_idvs": 141,
+      "share_of_all_matched_pct": 2.23,
+      "contracts_orders_only": 110,
+      "share_of_contracts_pct": 1.9,
+      "net_federal_obligations": 304358848.14,
+      "ambiguous_multi_phase_desc_count": 3
+    }
+  ],
+  "ambiguous_description_matched_samples": [
+    {
+      "piid": "NNC15CA06C",
+      "is_idv": false,
+      "canonical_agency": "National Aeronautics and Space Administration (NASA)",
+      "net_federal_obligations": 913619.35,
+      "earliest_action_date": "2015-03-26",
+      "award_base_action_date": "2015-03-26",
+      "description": "THE DEVELOPMENT OF CRITICAL COMPONENTS FOR 600W IODINE HALL PROPULSION SYSTEM IS A SBIR PHASE III FOLLOW-ON TO WORK COMPLETED UNDER SBIR PHASE I CONTRACT NNX12CD99P AND SBIR PHASE II CONTRACT NNX13CC82C. IGF::OT::IGF"
+    },
+    {
+      "piid": "W519TC25C0031",
+      "is_idv": false,
+      "canonical_agency": "Department of Defense (DoD/DoW)",
+      "net_federal_obligations": 2631352.83,
+      "earliest_action_date": "2025-05-30",
+      "award_base_action_date": "2025-05-30",
+      "description": "GLOBAL FORCE INFORMATION MANAGEMENT REQUIREMENT FOR VISUALIZATION ENGINEERING SERVICES AWARDED AS A PHASE III SBIR CONTRACT AS AN EXTENSION OF WORK ORIGINALLY PERFORMED UNDER PHASE I CONTRACT FA8649-20P-0649."
+    },
+    {
+      "piid": "W909MY23C0012",
+      "is_idv": false,
+      "canonical_agency": "Department of Defense (DoD/DoW)",
+      "net_federal_obligations": 6462348.0,
+      "earliest_action_date": "2023-09-21",
+      "award_base_action_date": "2023-09-21",
+      "description": "THE SBIR PHASE III REQUIRES THE CONTRACTOR DESIGN, TEST AND DELIVER NANO-LED DISPLAY FABRICATION FOR AUGMENTED REALITY CONTACT LENS BY USING WAFER TO WAFER BONDING TECHNOLOGY WHICH HAS BEEN DEVELOPED IN PHASE II."
+    }
+  ],
+  "secondary_parent_uei_matches_excluded": 8,
+  "ota_visibility": {
+    "matched_phase3_ota_count": 0,
+    "top10_phase2_awards_ota_count": 8,
+    "explanation": "FPDS <OtherTransactionAward> records lack <competition><research> (SR3/ST3) and OTAs are absent from USAspending."
+  },
+  "idv_separation": {
+    "matched_idv_count": 521,
+    "nonzero_idv_count": 13,
+    "idv_net_obligations": 66426752.23
+  }
+}

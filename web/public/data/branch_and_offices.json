@@ -1,0 +1,356 @@
+{
+  "attribution_note": "Each Phase II firm is attributed to its primary DoD Phase II Branch (921 of 3,559 Phase II firms hold awards across >1 Branch).",
+  "by_originating_branch": [
+    {
+      "primary_branch": "Air Force",
+      "phase2_firms": 1919,
+      "converted_firms": 559,
+      "conversion_rate_pct": 29.13,
+      "phase3_contract_count": 3059,
+      "net_federal_obligations": 11812374559.54,
+      "median_clean_lag_months": 21.4
+    },
+    {
+      "primary_branch": "Navy",
+      "phase2_firms": 541,
+      "converted_firms": 187,
+      "conversion_rate_pct": 34.57,
+      "phase3_contract_count": 1338,
+      "net_federal_obligations": 5470703365.48,
+      "median_clean_lag_months": 32.5
+    },
+    {
+      "primary_branch": "Army",
+      "phase2_firms": 417,
+      "converted_firms": 97,
+      "conversion_rate_pct": 23.26,
+      "phase3_contract_count": 478,
+      "net_federal_obligations": 1858976981.46,
+      "median_clean_lag_months": 31.0
+    },
+    {
+      "primary_branch": "Defense Advanced Research Projects Agency",
+      "phase2_firms": 211,
+      "converted_firms": 31,
+      "conversion_rate_pct": 14.69,
+      "phase3_contract_count": 170,
+      "net_federal_obligations": 433806111.07,
+      "median_clean_lag_months": 34.8
+    },
+    {
+      "primary_branch": "Defense Health Agency",
+      "phase2_firms": 122,
+      "converted_firms": 18,
+      "conversion_rate_pct": 14.75,
+      "phase3_contract_count": 39,
+      "net_federal_obligations": 106699553.06,
+      "median_clean_lag_months": 24.6
+    },
+    {
+      "primary_branch": "Missile Defense Agency",
+      "phase2_firms": 91,
+      "converted_firms": 30,
+      "conversion_rate_pct": 32.97,
+      "phase3_contract_count": 86,
+      "net_federal_obligations": 348316366.35,
+      "median_clean_lag_months": 35.7
+    },
+    {
+      "primary_branch": "Special Operations Command",
+      "phase2_firms": 77,
+      "converted_firms": 11,
+      "conversion_rate_pct": 14.29,
+      "phase3_contract_count": 26,
+      "net_federal_obligations": 137457554.93,
+      "median_clean_lag_months": 52.6
+    },
+    {
+      "primary_branch": "Defense Logistics Agency",
+      "phase2_firms": 76,
+      "converted_firms": 24,
+      "conversion_rate_pct": 31.58,
+      "phase3_contract_count": 92,
+      "net_federal_obligations": 203219342.95,
+      "median_clean_lag_months": 28.1
+    },
+    {
+      "primary_branch": "Office for Chemical and Biological Defense",
+      "phase2_firms": 26,
+      "converted_firms": 4,
+      "conversion_rate_pct": 15.38,
+      "phase3_contract_count": 6,
+      "net_federal_obligations": 7287923.3,
+      "median_clean_lag_months": 46.7
+    },
+    {
+      "primary_branch": "Defense Threat Reduction Agency",
+      "phase2_firms": 22,
+      "converted_firms": 8,
+      "conversion_rate_pct": 36.36,
+      "phase3_contract_count": 23,
+      "net_federal_obligations": 27752931.09,
+      "median_clean_lag_months": 22.0
+    },
+    {
+      "primary_branch": "Office of the Secretary of Defense",
+      "phase2_firms": 17,
+      "converted_firms": 1,
+      "conversion_rate_pct": 5.88,
+      "phase3_contract_count": 1,
+      "net_federal_obligations": 58350.0,
+      "median_clean_lag_months": 44.7
+    },
+    {
+      "primary_branch": "Space Development Agency",
+      "phase2_firms": 15,
+      "converted_firms": 2,
+      "conversion_rate_pct": 13.33,
+      "phase3_contract_count": 5,
+      "net_federal_obligations": 414836.0,
+      "median_clean_lag_months": 3.4
+    },
+    {
+      "primary_branch": "Defense Microelectronics Activity",
+      "phase2_firms": 10,
+      "converted_firms": 0,
+      "conversion_rate_pct": 0.0,
+      "phase3_contract_count": 0,
+      "net_federal_obligations": 0.0,
+      "median_clean_lag_months": null
+    },
+    {
+      "primary_branch": "National Geospatial-Intelligence Agency",
+      "phase2_firms": 8,
+      "converted_firms": 2,
+      "conversion_rate_pct": 25.0,
+      "phase3_contract_count": 3,
+      "net_federal_obligations": 8342187.26,
+      "median_clean_lag_months": null
+    },
+    {
+      "primary_branch": "Strategic Capabilities Office",
+      "phase2_firms": 7,
+      "converted_firms": 2,
+      "conversion_rate_pct": 28.57,
+      "phase3_contract_count": 2,
+      "net_federal_obligations": 8112654.68,
+      "median_clean_lag_months": null
+    }
+  ],
+  "top15_dod_offices_by_contract_count": [
+    {
+      "contracting_office_id": "N68335",
+      "office_name": "NAVAIR WARFARE CTR AIRCRAFT DIV",
+      "contract_count": 350,
+      "unique_firms": 104,
+      "net_federal_obligations": 1628557625.47
+    },
+    {
+      "contracting_office_id": "FA8771",
+      "office_name": "FA8771  AFLCMC GBK",
+      "contract_count": 261,
+      "unique_firms": 10,
+      "net_federal_obligations": 280971733.1
+    },
+    {
+      "contracting_office_id": "N66604",
+      "office_name": "NUWC DIV NEWPORT",
+      "contract_count": 164,
+      "unique_firms": 4,
+      "net_federal_obligations": 87384329.87
+    },
+    {
+      "contracting_office_id": "FA8571",
+      "office_name": "FA8571  MAINT CONTRACTING AFSC PZIM",
+      "contract_count": 150,
+      "unique_firms": 38,
+      "net_federal_obligations": 154536457.12
+    },
+    {
+      "contracting_office_id": "FA7014",
+      "office_name": "FA7014  AFDW PK",
+      "contract_count": 137,
+      "unique_firms": 25,
+      "net_federal_obligations": 288768172.56
+    },
+    {
+      "contracting_office_id": "FA8650",
+      "office_name": "FA8650  USAF AFMC AFRL PZL AFRL/PZL",
+      "contract_count": 134,
+      "unique_firms": 83,
+      "net_federal_obligations": 1161980286.49
+    },
+    {
+      "contracting_office_id": "N00024",
+      "office_name": "NAVSEA HQ",
+      "contract_count": 90,
+      "unique_firms": 30,
+      "net_federal_obligations": 1897580224.44
+    },
+    {
+      "contracting_office_id": "FA8750",
+      "office_name": "FA8750  AFRL RIK",
+      "contract_count": 71,
+      "unique_firms": 19,
+      "net_federal_obligations": 502874199.57
+    },
+    {
+      "contracting_office_id": "FA2280",
+      "office_name": "FA2280  AFRL/RGKA",
+      "contract_count": 67,
+      "unique_firms": 25,
+      "net_federal_obligations": 161851272.13
+    },
+    {
+      "contracting_office_id": "N00164",
+      "office_name": "NSWC CRANE",
+      "contract_count": 67,
+      "unique_firms": 6,
+      "net_federal_obligations": 112527718.34
+    },
+    {
+      "contracting_office_id": "N00014",
+      "office_name": "OFFICE OF NAVAL RESEARCH",
+      "contract_count": 66,
+      "unique_firms": 41,
+      "net_federal_obligations": 325777033.6
+    },
+    {
+      "contracting_office_id": "W911NF",
+      "office_name": "W6QK ACC-APG DURHAM",
+      "contract_count": 59,
+      "unique_firms": 26,
+      "net_federal_obligations": 181892520.35
+    },
+    {
+      "contracting_office_id": "SP4701",
+      "office_name": "DCSO PHILADELPHIA",
+      "contract_count": 57,
+      "unique_firms": 30,
+      "net_federal_obligations": 143253316.45
+    },
+    {
+      "contracting_office_id": "W911QX",
+      "office_name": "W6QK ACC-APG ADELPHI",
+      "contract_count": 50,
+      "unique_firms": 23,
+      "net_federal_obligations": 154285502.67
+    },
+    {
+      "contracting_office_id": "FA8629",
+      "office_name": "FA8629 AFLCMC WISK SOF/PR",
+      "contract_count": 50,
+      "unique_firms": 6,
+      "net_federal_obligations": 23474151.63
+    }
+  ],
+  "top15_dod_offices_by_net_obligations": [
+    {
+      "contracting_office_id": "N00024",
+      "office_name": "NAVSEA HQ",
+      "contract_count": 90,
+      "unique_firms": 30,
+      "net_federal_obligations": 1897580224.44
+    },
+    {
+      "contracting_office_id": "N68335",
+      "office_name": "NAVAIR WARFARE CTR AIRCRAFT DIV",
+      "contract_count": 350,
+      "unique_firms": 104,
+      "net_federal_obligations": 1628557625.47
+    },
+    {
+      "contracting_office_id": "FA8650",
+      "office_name": "FA8650  USAF AFMC AFRL PZL AFRL/PZL",
+      "contract_count": 134,
+      "unique_firms": 83,
+      "net_federal_obligations": 1161980286.49
+    },
+    {
+      "contracting_office_id": "FA8750",
+      "office_name": "FA8750  AFRL RIK",
+      "contract_count": 71,
+      "unique_firms": 19,
+      "net_federal_obligations": 502874199.57
+    },
+    {
+      "contracting_office_id": "H92408",
+      "office_name": "HQ USSOCOM",
+      "contract_count": 23,
+      "unique_firms": 6,
+      "net_federal_obligations": 470049623.04
+    },
+    {
+      "contracting_office_id": "N00014",
+      "office_name": "OFFICE OF NAVAL RESEARCH",
+      "contract_count": 66,
+      "unique_firms": 41,
+      "net_federal_obligations": 325777033.6
+    },
+    {
+      "contracting_office_id": "FA8806",
+      "office_name": "FA8806 BATTLE MNGMNT C3 SSC/BCK",
+      "contract_count": 7,
+      "unique_firms": 4,
+      "net_federal_obligations": 301829535.19
+    },
+    {
+      "contracting_office_id": "FA8730",
+      "office_name": "FA8730  KESSEL RUN AFLCMC/HBBK",
+      "contract_count": 44,
+      "unique_firms": 26,
+      "net_federal_obligations": 297140143.38
+    },
+    {
+      "contracting_office_id": "FA7014",
+      "office_name": "FA7014  AFDW PK",
+      "contract_count": 137,
+      "unique_firms": 25,
+      "net_federal_obligations": 288768172.56
+    },
+    {
+      "contracting_office_id": "FA8771",
+      "office_name": "FA8771  AFLCMC GBK",
+      "contract_count": 261,
+      "unique_firms": 10,
+      "net_federal_obligations": 280971733.1
+    },
+    {
+      "contracting_office_id": "W900KK",
+      "office_name": "W6QK ACC-APG-ORLANDO",
+      "contract_count": 29,
+      "unique_firms": 14,
+      "net_federal_obligations": 275605407.69
+    },
+    {
+      "contracting_office_id": "N00421",
+      "office_name": "NAVAL AIR WARFARE CENTER AIR DIV",
+      "contract_count": 16,
+      "unique_firms": 5,
+      "net_federal_obligations": 245042742.48
+    },
+    {
+      "contracting_office_id": "FA8612",
+      "office_name": "FA8612  AFLCMC C3BM C3",
+      "contract_count": 15,
+      "unique_firms": 7,
+      "net_federal_obligations": 243053867.11
+    },
+    {
+      "contracting_office_id": "FA9453",
+      "office_name": "FA9453  AFRL RJZ",
+      "contract_count": 36,
+      "unique_firms": 24,
+      "net_federal_obligations": 210899565.29
+    },
+    {
+      "contracting_office_id": "N00039",
+      "office_name": "NAVAL INFORMATION WARFARE SYSTEMS",
+      "contract_count": 47,
+      "unique_firms": 20,
+      "net_federal_obligations": 208406697.44
+    }
+  ],
+  "total_dod_phase3_contracts": 4465,
+  "total_dod_unique_contracting_offices": 379
+}

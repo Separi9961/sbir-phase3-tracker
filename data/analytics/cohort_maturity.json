@@ -1,0 +1,189 @@
+{
+  "lag_methodology": {
+    "matched_phase2_firms_total": 976,
+    "pre2018_p2_carryover_firms": 455,
+    "p3_signed_before_earliest_2018_p2": 280,
+    "p3_eff_before_earliest_2018_p2": 320,
+    "valid_pair_count_p3_ge_p2_signed": 696,
+    "clean_no_carryover_valid_count": 438,
+    "excluded_from_clean_lag_count": 538,
+    "median_earliest_p2_to_p3_months_all_valid": 21.2,
+    "median_recent_prior_p2_to_p3_months_all_valid": 10.5,
+    "median_earliest_p2_to_p3_months_clean_no_carryover": 23.7,
+    "median_recent_prior_p2_to_p3_months_clean_no_carryover": 12.4,
+    "p25_earliest_clean_mo": 11.9,
+    "p75_earliest_clean_mo": 39.9
+  },
+  "by_first_phase2_year": [
+    {
+      "first_phase2_year": 2018,
+      "maturity_band": "2018\u20132021 Mature",
+      "phase2_firms": 550,
+      "converted_firms": 263,
+      "conversion_rate_pct": 47.82,
+      "phase3_contract_count": 2120,
+      "net_federal_obligations": 8662661145.94,
+      "median_clean_lag_months": 35.8
+    },
+    {
+      "first_phase2_year": 2019,
+      "maturity_band": "2018\u20132021 Mature",
+      "phase2_firms": 527,
+      "converted_firms": 202,
+      "conversion_rate_pct": 38.33,
+      "phase3_contract_count": 1434,
+      "net_federal_obligations": 4847445637.19,
+      "median_clean_lag_months": 21.7
+    },
+    {
+      "first_phase2_year": 2020,
+      "maturity_band": "2018\u20132021 Mature",
+      "phase2_firms": 596,
+      "converted_firms": 192,
+      "conversion_rate_pct": 32.21,
+      "phase3_contract_count": 849,
+      "net_federal_obligations": 3384465404.66,
+      "median_clean_lag_months": 26.5
+    },
+    {
+      "first_phase2_year": 2021,
+      "maturity_band": "2018\u20132021 Mature",
+      "phase2_firms": 418,
+      "converted_firms": 96,
+      "conversion_rate_pct": 22.97,
+      "phase3_contract_count": 265,
+      "net_federal_obligations": 913082569.11,
+      "median_clean_lag_months": 30.2
+    },
+    {
+      "first_phase2_year": 2022,
+      "maturity_band": "2022\u20132023 Developing",
+      "phase2_firms": 452,
+      "converted_firms": 90,
+      "conversion_rate_pct": 19.91,
+      "phase3_contract_count": 234,
+      "net_federal_obligations": 959241480.23,
+      "median_clean_lag_months": 24.2
+    },
+    {
+      "first_phase2_year": 2023,
+      "maturity_band": "2022\u20132023 Developing",
+      "phase2_firms": 327,
+      "converted_firms": 64,
+      "conversion_rate_pct": 19.57,
+      "phase3_contract_count": 186,
+      "net_federal_obligations": 972459160.32,
+      "median_clean_lag_months": 19.2
+    },
+    {
+      "first_phase2_year": 2024,
+      "maturity_band": "2024\u20132025 Early",
+      "phase2_firms": 354,
+      "converted_firms": 46,
+      "conversion_rate_pct": 12.99,
+      "phase3_contract_count": 195,
+      "net_federal_obligations": 533702240.6,
+      "median_clean_lag_months": 18.1
+    },
+    {
+      "first_phase2_year": 2025,
+      "maturity_band": "2024\u20132025 Early",
+      "phase2_firms": 326,
+      "converted_firms": 23,
+      "conversion_rate_pct": 7.06,
+      "phase3_contract_count": 45,
+      "net_federal_obligations": 150465079.12,
+      "median_clean_lag_months": 7.2
+    },
+    {
+      "first_phase2_year": 2026,
+      "maturity_band": "2026 Incomplete/Lapse",
+      "phase2_firms": 9,
+      "converted_firms": 0,
+      "conversion_rate_pct": 0.0,
+      "phase3_contract_count": 0,
+      "net_federal_obligations": 0.0,
+      "median_clean_lag_months": null
+    }
+  ],
+  "by_maturity_band": [
+    {
+      "maturity_band": "2018\u20132021 Mature",
+      "phase2_firms": 2091,
+      "converted_firms": 753,
+      "conversion_rate_pct": 36.01,
+      "phase3_contract_count": 4668,
+      "net_federal_obligations": 17807654756.9,
+      "median_clean_lag_months": 26.0
+    },
+    {
+      "maturity_band": "2022\u20132023 Developing",
+      "phase2_firms": 779,
+      "converted_firms": 154,
+      "conversion_rate_pct": 19.77,
+      "phase3_contract_count": 420,
+      "net_federal_obligations": 1931700640.55,
+      "median_clean_lag_months": 21.4
+    },
+    {
+      "maturity_band": "2024\u20132025 Early",
+      "phase2_firms": 680,
+      "converted_firms": 69,
+      "conversion_rate_pct": 10.15,
+      "phase3_contract_count": 240,
+      "net_federal_obligations": 684167319.72,
+      "median_clean_lag_months": 11.8
+    },
+    {
+      "maturity_band": "2026 Incomplete/Lapse",
+      "phase2_firms": 9,
+      "converted_firms": 0,
+      "conversion_rate_pct": 0.0,
+      "phase3_contract_count": 0,
+      "net_federal_obligations": 0.0,
+      "median_clean_lag_months": null
+    }
+  ],
+  "standard_vs_d2p2": [
+    {
+      "pathway": "Standard Phase II Only",
+      "phase2_firms": 2018,
+      "converted_firms": 481,
+      "conversion_rate_pct": 23.84,
+      "phase3_contract_count": 2355,
+      "net_federal_obligations": 11267566998.99,
+      "median_clean_lag_months": 24.9,
+      "median_all_valid_lag_months": 20.6
+    },
+    {
+      "pathway": "Direct-to-Phase-II Only",
+      "phase2_firms": 692,
+      "converted_firms": 104,
+      "conversion_rate_pct": 15.03,
+      "phase3_contract_count": 520,
+      "net_federal_obligations": 1398337990.15,
+      "median_clean_lag_months": 18.9,
+      "median_all_valid_lag_months": 20.0
+    },
+    {
+      "pathway": "Both Standard & D2P2",
+      "phase2_firms": 849,
+      "converted_firms": 391,
+      "conversion_rate_pct": 46.05,
+      "phase3_contract_count": 2453,
+      "net_federal_obligations": 7757617728.03,
+      "median_clean_lag_months": 25.0,
+      "median_all_valid_lag_months": 22.0
+    },
+    {
+      "pathway": "Any Direct-to-Phase-II (Combined)",
+      "phase2_firms": 1541,
+      "converted_firms": 495,
+      "conversion_rate_pct": 32.12,
+      "phase3_contract_count": 2973,
+      "net_federal_obligations": 9155955718.18,
+      "median_clean_lag_months": 22.9,
+      "median_all_valid_lag_months": 21.4
+    }
+  ]
+}
