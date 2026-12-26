@@ -2,7 +2,7 @@
 
 An unclassified, open-source defense industrial base (DIB) analytics pipeline and static executive dashboard measuring how Department of War / Department of Defense (DoW/DoD) SBIR and STTR Phase II prototypes transition into federal Phase III production contracts—modeled directly against the **April 2026 SBIR/STTR Reauthorization (P.L. 119-83)**.
 
-🔗 **Live Dashboard:** `[https://your-app.vercel.app]`  
+🔗 **Live Dashboard:** `https://palmetto-civic-translator.vercel.app/`  
 📄 **Policy Brief:** [`docs/executive_policy_brief.md`](./docs/executive_policy_brief.md)  
 🛡️ **Governance & Audit Trail:** [`AGENTS.md`](./AGENTS.md) · [`docs/profile.md`](./docs/profile.md) · [`docs/entity_audit.md`](./docs/entity_audit.md) · [`docs/phase3_match_audit.md`](./docs/phase3_match_audit.md) · [`docs/analytics_summary.md`](./docs/analytics_summary.md)
 
